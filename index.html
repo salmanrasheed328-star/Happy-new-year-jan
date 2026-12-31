@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy New Year, Humaira</title>
+<meta name="claude:search" content="A purple New Year 2027 surprise for Humaira. Unlock it with a password, then go through a countdown, memory cards, a love wheel, a letter, promises and a fireworks finale with lanterns.">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100%;color:#fff;font:500 1rem/1.6 Quicksand,sans-serif;text-align:center;background:radial-gradient(circle at 50% 110%,#f0b3ff,#8b2fc9 35%,#2b0a5c 70%,#17043a) fixed #17043a}
+main{max-width:26rem;margin:auto;padding:2.5rem 1.2rem}
+section{display:none}section.on{display:block;animation:in .8s}
+@keyframes in{from{opacity:0;transform:scale(.96)}}
+h1{font:400 2.7rem/1.25 'Great Vibes',cursive;text-shadow:0 0 18px #e879f9;margin:0 0 1rem}
+.box{background:#2b0a5c99;border:1px solid #e879f988;border-radius:1.2rem;padding:1rem;margin:.8rem 0}
+button,input{font:700 1rem Quicksand,sans-serif;border-radius:3rem;padding:.8rem 1.6rem;border:1px solid #f0abfc;color:#fff;background:linear-gradient(90deg,#9333ea,#ec4899);margin:.5rem}
+input{background:#17043a;text-align:center;width:90%}
+#num{font-size:5rem;width:10rem;height:10rem;line-height:8rem;border-radius:50%;margin:2rem auto}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.grid button{margin:0;border-radius:1rem;background:#fff;color:#4c1d95;padding:.8rem}
+.grid span{display:block;font-size:3.5rem}
+#wheel{width:18rem;height:18rem;border-radius:50%;border:5px solid #fff;margin:auto;position:relative;transition:transform 4s cubic-bezier(.15,.8,.2,1);background:repeating-conic-gradient(#a855f7 0 30deg,#db2777 0 60deg,#6d28d9 0 90deg)}
+#wheel i{position:absolute;left:50%;top:50%;width:0;height:0;font-style:normal}
+#wheel i b{position:absolute;left:2.1rem;width:6.2rem;top:0;translate:0 -50%;font-size:.68rem;line-height:1.15}
+#paper{background:#fff8ee;color:#4c1d95;font:1.5rem/1.6 'Great Vibes',cursive;text-align:left;white-space:pre-wrap;border-radius:.6rem;padding:1.2rem;min-height:18rem}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+main{position:relative;z-index:1}
+.deco{position:fixed;pointer-events:none}
+.bl{font-size:2.6rem;line-height:1;width:9rem;filter:hue-rotate(290deg) saturate(1.6) drop-shadow(0 0 8px #e879f9)}
+.bl.a{top:env(safe-area-inset-top,0px);left:-.6rem;text-align:left}.bl.b{bottom:0;right:-.6rem;text-align:right}
+.moon{top:5%;right:8%;width:3.5rem;height:3.5rem;border-radius:50%;box-shadow:-14px 10px 0 #fde7ff;rotate:-10deg;filter:drop-shadow(0 0 12px #f0abfc)}
+.cloud{left:-20%;right:-20%;bottom:-3rem;height:13rem;filter:blur(8px);background:radial-gradient(circle at 15% 80%,#f5c2ff 0 4rem,#0000 6rem),radial-gradient(circle at 40% 100%,#d8a4ff 0 5rem,#0000 7rem),radial-gradient(circle at 65% 85%,#f5c2ff 0 3rem,#0000 6rem),radial-gradient(circle at 88% 75%,#c084fc 0 4rem,#0000 6rem)}
+h1{background:linear-gradient(90deg,#fff,#f5b8ff,#ffe3a3,#fff);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 0 10px #d946ef);animation:shine 4s linear infinite;padding:0 .2em}
+@keyframes shine{to{background-position:-200%}}
+.box{box-shadow:0 0 22px #d946ef66,inset 0 0 18px #a855f744;backdrop-filter:blur(6px)}
+button:not(#env):not(.grid button){box-shadow:0 0 18px #ec4899aa}
+button:active{scale:.94}
+#wheel{box-shadow:0 0 35px #f0abfc}
+.grid button{box-shadow:0 8px 20px #17043a88;rotate:-2deg}.grid button:nth-child(even){rotate:2deg}
+#env{position:relative;display:block;width:16rem;height:10rem;margin:3rem auto;padding:0;border:0;border-radius:.6rem;background:#d8b4fe;box-shadow:0 0 30px #f0abfc;animation:float 2.5s ease-in-out infinite alternate}
+#env[hidden]{display:none}
+#env::before{content:'';position:absolute;inset:0 0 40% 0;background:#c084fc;clip-path:polygon(0 0,100% 0,50% 100%)}
+#env::after{content:'💜';position:absolute;left:50%;top:50%;translate:-50% -50%;font-size:2.4rem}
+@keyframes float{to{translate:0 -10px}}
+#paper{box-shadow:0 0 30px #f0abfc;background:repeating-linear-gradient(#fff8ee 0 2.3rem,#e9d5ff 0 2.4rem);line-height:2.4rem}
+</style></head><body>
+<div class="deco moon"></div><div class="deco cloud"></div><div class="deco bl a">🌸🌸🌸<br>🌸🌸<br>🌸</div><div class="deco bl b">🌸<br>🌸🌸<br>🌸🌸🌸</div>
+<canvas id="c" aria-hidden="true" style="z-index:2"></canvas>
+<main>
+<section class="on"><div class="box"><h1>A surprise for you</h1><p style="font-size:3rem;margin:0">🔐</p><p id="hint">Enter the secret password. Hint: your name 💜</p><input id="pw" type="password" aria-label="Password"><br><button id="open">Unlock ♡</button></div></section>
+<section><h1>Welcome to Our New Year Celebration</h1><div class="box">Every second with you is my favourite kind of magic. Let’s walk into 2027 together, hand in hand. 💜</div><div id="num" class="box"></div></section>
+<section><h1>Moments I wish for us</h1><p>Tap a card</p><div class="grid" id="cards"></div><p class="box" id="cap">💜</p><button class="next">Next ♡</button></section>
+<section><h1>Spin the love wheel</h1><div style="font-size:1.8rem">▼</div><div id="wheel"></div><p class="box" id="prize">What will you win?</p><button id="spin">Spin 💫</button><button class="next">Next ♡</button></section>
+<section><h1>A letter for you 💌</h1><button id="env" aria-label="Open the letter"></button><div id="paper" hidden></div><button class="next">Next ♡</button></section>
+<section><h1>My Promises to You in 2027</h1><div id="proms"></div><button id="prom">Reveal a promise 🤞</button></section>
+<section><h1>Happy New Year 2027 ❤️</h1><div class="box">Another year, and my heart still chooses you… May 2027 bring you endless smiles, answered prayers, and all the love you deserve.</div><p style="font-size:5rem;margin:0">💐</p><button class="next">One last surprise ✨</button></section>
+<section><div style="height:11rem"></div><div class="box" style="font:1.8rem/1.5 'Great Vibes',cursive">Happy New Year 2027, my love and my fiancée. 💋<br>— Salman</div><button onclick="location.reload()">Replay 🔁</button></section>
+</main>
+<script>
+const S=[...document.querySelectorAll('section')];let cur=0,fin=false;
+function go(n){S[cur].classList.remove('on');S[cur=n].classList.add('on');scrollTo(0,0);if(n==1){let k=10;num.textContent=k;const t=setInterval(()=>{if(--k)num.textContent=k;else{clearInterval(t);go(2)}},1000)}if(n==7)fin=true}
+document.querySelectorAll('.next').forEach(b=>b.onclick=()=>go(cur+1));
+document.getElementById('open').onclick=()=>{pw.value.trim().toLowerCase()=='humaira'?go(1):hint.textContent='Not quite. Type your own name 💜'};
+pw.onkeydown=e=>{if(e.key=='Enter')document.getElementById('open').click()};
+[['🍿','Movie nights','The film is your choice. The popcorn is shared.'],['🏖️','By the sea','Walking by the waves with nowhere to hurry.'],['🧺','Little picnics','Good food, and long talks.'],['🌧️','Rainy days','Chai, pakoras and you.'],['🛵','Long rides','The long way home, on purpose.'],['🌃','City lights','Your hand in mine.']].forEach(([e,t,d])=>{const b=document.createElement('button');b.innerHTML='<span>'+e+'</span>'+t;b.onclick=()=>cap.textContent=d;cards.append(b)});
+const Z=['Make me laugh 😂','Send a voice note 🎤','Send me a selfie 🤳','Love confession 💌','Promise for 2027 🤞','Mystery gift 🎁','Give me three promises 🤝','Jackpot heart 💖','Spin again 🔁','Send me a kiss 😘','A lovely hug 🤗','Say I love you 3 times ❤️'];
+Z.forEach((t,i)=>wheel.insertAdjacentHTML('beforeend',`<i style="transform:rotate(${i*30-75}deg)"><b>${t}</b></i>`));
+let rot=0;spin.onclick=()=>{spin.disabled=true;const i=Math.random()*12|0;rot+=1800+((360-(i*30+15)-rot%360)+360)%360;wheel.style.transform=`rotate(${rot}deg)`;prize.textContent='Spinning…';setTimeout(()=>{prize.textContent=Z[i];boom(innerWidth/2,innerHeight/3);if(i==8){prize.textContent+=' Spinning once more…';setTimeout(()=>{spin.disabled=false;if(cur==3)spin.click()},1400)}else spin.disabled=false},4100)};
+const L="My love,\n\nYou are the calm in my noise and the light in my evenings. Every dream I have for 2027 begins and ends with you.\n\nYours, Salman";
+env.onclick=()=>{env.hidden=true;paper.hidden=false;let i=0;const t=setInterval(()=>{paper.textContent=L.slice(0,++i);if(i>=L.length)clearInterval(t)},35)};
+const R=['I will listen to you with my whole heart.','I will make you laugh even on hard days.','I will always be honest with you.','I will make time memorable for us.','I will be your friend, your partner, and the best husband every time…','I will become someone you can trust more than anyone else in the world.','I will be the best choice you could ever make.','I will cherish your happiness above everything else.','I will always stand by you and our children in the future.','You will always feel safe and secure with me.'];let r=0;
+prom.onclick=()=>{if(r<R.length){proms.insertAdjacentHTML('beforeend','<div class="box">💗 '+R[r++]+'</div>');if(r==R.length)prom.textContent='Next ♡'}else go(6)};
+const x=c.getContext('2d'),P=[],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;let W,H,f=0;
+function size(){W=c.width=innerWidth;H=c.height=innerHeight}size();onresize=size;
+const F=Array.from({length:calm?0:35},()=>({x:Math.random(),y:Math.random(),s:Math.random()*4+2}));
+function boom(a,b){if(calm)return;const h=Math.random()*360;for(let i=0;i<60;i++){const q=Math.random()*7,v=Math.random()*4+1;P.push({x:a,y:b,u:Math.cos(q)*v,v:Math.sin(q)*v,l:1,h})}}
+addEventListener('pointerdown',e=>boom(e.clientX,e.clientY));
+const G={2:'111001111100111',0:'111101101101111',7:'111001001001001'};
+(function draw(){f++;x.clearRect(0,0,W,H);x.fillStyle='#f5b8ff99';F.forEach(p=>{p.y=(p.y+p.s/3000)%1;x.beginPath();x.ellipse(p.x*W+Math.sin(f/40+p.s)*15,p.y*H,p.s,p.s/2,f/50+p.s,0,7);x.fill()});
+if(fin){const d=Math.min(18,W/18);let X=W/2-d*7.5;x.fillStyle='#ffd766';[...'2027'].forEach(n=>{[...G[n]].forEach((v,i)=>{if(+v){x.beginPath();x.arc(X+i%3*d,60+(i/3|0)*d,d*.35,0,7);x.fill()}});X+=d*4});if(!calm){if(f%45==0)boom(Math.random()*W,Math.random()*H*.5);x.font='28px serif';for(let i=0;i<6;i++)x.fillText('🏮',(i+.4)*W/6,H-((f*(1+i%3*.4)+i*140)%(H+40)))}}
+for(let i=P.length;i--;){const p=P[i];p.x+=p.u;p.y+=p.v;p.v+=.04;p.l-=.015;if(p.l<=0){P.splice(i,1);continue}x.fillStyle=`hsla(${p.h},100%,75%,${p.l})`;x.fillRect(p.x,p.y,3,3)}
+requestAnimationFrame(draw)})();
+</script></body></html>
